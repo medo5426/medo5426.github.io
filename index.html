@@ -1,12 +1,316 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>My Portfolio</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohamed Moner — Senior Unity Developer | Game Engineering Portfolio</title>
+  <meta name="description" content="Mohamed Moner, senior Unity and C# developer and founder of GeekPit Studio in Cairo. Explore multiplayer, gameplay and porting work across 12 Nintendo Switch releases.">
+  <meta name="theme-color" content="#091321">
+  <link rel="canonical" href="https://medo5426.github.io/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://medo5426.github.io/">
+  <meta property="og:title" content="Mohamed Moner — Senior Unity Developer">
+  <meta property="og:description" content="My work as the sole programmer on 12 Nintendo Switch games, from multiplayer racing to arcade scoring.">
+  <meta property="og:image" content="https://medo5426.github.io/assets/portfolio-share.png">
+  <meta property="og:image:alt" content="Game portfolio featuring a scene from Moorhuhn Pirates">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"Person","name":"Mohamed Moner","jobTitle":"Senior Unity Developer","url":"https://medo5426.github.io/","worksFor":{"@type":"Organization","name":"GeekPit Studio","url":"https://geekpit.com/"},"sameAs":["https://github.com/medo5426","https://www.linkedin.com/in/mohamed-moner-42a5bb11b/"]}
+  </script>
+  <script src="site.js" defer></script>
 </head>
-<body>
-  <h1>Welcome to My Portfolio</h1>
-  <p>You can view or download my portfolio below:</p>
-  <a href="portfolio.pdf" target="_blank">View My Portfolio (PDF)</a>
+<body id="top">
+  <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="switch" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M10.8 1H7.7A6.7 6.7 0 0 0 1 7.7v8.6A6.7 6.7 0 0 0 7.7 23h3.1Zm-2 2v18H7.7A4.7 4.7 0 0 1 3 16.3V7.7A4.7 4.7 0 0 1 7.7 3ZM13.2 1v22h3.1a6.7 6.7 0 0 0 6.7-6.7V7.7A6.7 6.7 0 0 0 16.3 1ZM18 12a2.2 2.2 0 1 0 0 4.4 2.2 2.2 0 0 0 0-4.4"/><circle cx="6" cy="8" r="1.7"/></symbol>
+    <symbol id="mark" viewBox="0 0 74 34"><path fill="currentColor" d="M0 32 7 2h9l3.2 13.3L28.8 2h9.8l-7 30H23l3.5-15.1L17 29.2h-1.8L11.5 17 8.1 32zm35 0 7-30h9l3.2 13.3L63.8 2h9.8l-7 30H58l3.5-15.1L52 29.2h-1.8L46.5 17l-3.4 15z"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="document" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 12h8m-8 4h6"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M6 5.5c0-1.4 1-2.1 2.3-1.4l12 6.7c1 .6 1 1.8 0 2.4l-12 6.7C7 20.6 6 20 6 18.5Z" stroke="none" fill="currentColor"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="li" viewBox="0 0 24 24"><path stroke="none" fill-rule="evenodd" fill="currentColor" d="M3.5 1h17A2.5 2.5 0 0 1 23 3.5v17a2.5 2.5 0 0 1-2.5 2.5h-17A2.5 2.5 0 0 1 1 20.5v-17A2.5 2.5 0 0 1 3.5 1Zm1.2 8.3h3.1v10H4.7Zm1.55-5a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6ZM10 9.3h3v1.4c.5-1 1.6-1.7 3-1.7 3.15 0 3.75 2 3.75 4.8v5.5h-3.1v-4.9c0-1.2 0-2.7-1.65-2.7-1.75 0-1.9 1.35-1.9 2.6v5H10Z"/></symbol>
+    <symbol id="gh" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .8a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.55l-.02-2.14c-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.97.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.51-1.47.11-3.06 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.77.12 3.06.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.26 5.69.42.36.78 1.06.78 2.14l-.01 3.15c0 .3.21.67.8.55A11.5 11.5 0 0 0 12 .8Z"/></symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast">
+    <div class="wrap topbar">
+      <a href="#top" class="logo" aria-label="Mohamed Moner home"><svg aria-hidden="true" viewBox="0 0 74 34"><use href="#mark"/></svg></a>
+      <nav aria-label="Main" id="navigation">
+        <a href="#work">Selected work</a>
+        <a href="#releases">Releases</a>
+        <a href="https://geekpit.com/">GeekPit Studio <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+      </nav>
+      <div class="tools">
+        <div class="social"><a href="https://github.com/medo5426" aria-label="GitHub profile"><svg class="icon" aria-hidden="true"><use href="#gh"/></svg></a>
+          <a href="https://www.linkedin.com/in/mohamed-moner-42a5bb11b/" aria-label="LinkedIn profile"><svg class="icon" aria-hidden="true"><use href="#li"/></svg></a></div>
+        <a class="contact-btn" href="#contact"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg> Get in touch</a>
+        <button class="nav-toggle circle" aria-label="Menu" aria-controls="navigation" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section aria-labelledby="name" class="hero">
+      <img class="landscape" src="assets/meadow.webp" width="1734" height="907" fetchpriority="high" alt="">
+      <div class="wrap">
+        <div class="intro">
+          <p class="eyebrow">Game engineering portfolio</p>
+          <h1 id="name">Mohamed <span>Moner<svg viewBox="0 0 266 23" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M2 15Q116-11 242 9L224 8Q253 11 266 16Q203 7 151 10Q75 12 13 22L19 20L6 21L11 19L0 18L8 16Z"/><path fill="currentColor" d="M160 10Q230 9 264 18Q210 10 160 12Z"/></svg></span></h1>
+          <p class="role">Senior Unity Developer</p>
+          <p class="bio">I’m the founder of <a href="https://geekpit.com/">GeekPit Studio</a> in Cairo, with 10+ years in Unity and C#. I was the sole programmer on 12 Nintendo Switch games.</p>
+          <div class="actions">
+            <a class="primary" href="portfolio.pdf" target="_blank" rel="noopener" aria-label="View portfolio PDF in a new tab"><svg class="icon" aria-hidden="true"><use href="#document"/></svg> View portfolio <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+            <a href="assets/reel.mp4" class="reel-link" id="watch"><span class="play"><svg class="icon" aria-hidden="true"><use href="#play"/></svg></span>Watch reel <span class="duration">0:32</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap work" id="work" aria-labelledby="work-heading">
+      <div class="section-top">
+        <h2 id="work-heading">Selected work</h2>
+        <div class="controls" hidden>
+          <span class="sr" id="current" aria-live="polite"></span>
+          <button class="circle prev" aria-label="Previous projects" aria-controls="projects"><svg class="icon" aria-hidden="true"><use href="#next"/></svg></button>
+          <button class="circle next" aria-label="Next projects" aria-controls="projects"><svg class="icon" aria-hidden="true"><use href="#next"/></svg></button>
+        </div>
+      </div>
+      <ul id="projects" class="projects" aria-label="Selected game projects">
+          <li>
+            <a class="project" href="https://geekpit.com/games/moorhuhn-kart-2/" data-article="kart-2">
+              <div class="frame"><img src="assets/games/kart-2.jpg" loading="eager" width="960" height="540" alt=""></div>
+              <div class="project-text">
+                <span class="topic">Multiplayer</span>
+                <h3>Moorhuhn Kart 2</h3>
+                <span class="summary">Seven online racers, four local players</span>
+                <svg class="icon forward" aria-hidden="true"><use href="#next"/></svg>
+              </div>
+            </a>
+            <template id="story-kart-2">
+              <img class="case-art" src="assets/games/split-screen.jpg" alt="Four players race on one Switch, each with a separate view of the course." width="1280" height="720">
+              <div class="case-copy">
+                <p class="eyebrow">Moorhuhn Kart 2</p>
+                <h2 id="case-heading">Seven online racers, four local players</h2>
+                <p>When two karts reach the same power-up, every player needs to see who picked it up and which kart it hit.</p>
+                <p>I used Photon PUN to synchronize pickups and hits, build matchmaking and handle disconnects for up to seven racers. For local play, I gave each of four players a separate camera and Joy-Con on one Nintendo Switch.</p>
+                <div class="case-foot"><span>Photon PUN · Split-screen · Joy-Con</span><a class="inline" href="https://geekpit.com/games/moorhuhn-kart-2/">View game <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a></div>
+              </div>
+            </template>
+          </li>
+          <li>
+            <a class="project" href="https://geekpit.com/games/traps-and-treasures/" data-article="traps">
+              <div class="frame"><img src="assets/games/traps.jpg" loading="eager" width="960" height="540" alt=""></div>
+              <div class="project-text">
+                <span class="topic">Platforming</span>
+                <h3>Traps and Treasures</h3>
+                <span class="summary">Movement across 85 levels</span>
+                <svg class="icon forward" aria-hidden="true"><use href="#next"/></svg>
+              </div>
+            </a>
+            <template id="story-traps">
+              <img class="case-art" src="assets/games/traps.jpg" alt="Moorhuhn swings across a gap on a vine in the jungle." width="1280" height="720">
+              <div class="case-copy">
+                <p class="eyebrow">Traps and Treasures</p>
+                <h2 id="case-heading">Movement across 85 levels</h2>
+                <p>When a player lets go of a vine, the timing determines whether they land on a platform or fall short. I programmed the jump, swing and combat mechanics across all three Traps and Treasures games.</p>
+                <p>I also built the scoring and ranking systems. A breakdown of collected treasure and defeated enemies shows what a player missed, and stage rankings give them a reason to try a different route.</p>
+                <div class="case-foot"><span>Unity · C# · Leaderboards</span><a class="inline" href="https://geekpit.com/games/traps-and-treasures/">View first game <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a></div>
+              </div>
+            </template>
+          </li>
+          <li>
+            <a class="project" href="https://geekpit.com/games/moorhuhn-x/" data-article="x">
+              <div class="frame"><img src="assets/games/x.jpg" loading="eager" width="960" height="540" alt=""></div>
+              <div class="project-text">
+                <span class="topic">WebGL &amp; online services</span>
+                <h3>Moorhuhn X</h3>
+                <span class="summary">Taking the hunt to the browser</span>
+                <svg class="icon forward" aria-hidden="true"><use href="#next"/></svg>
+              </div>
+            </a>
+            <template id="story-x">
+              <img class="case-art" src="assets/games/x.jpg" alt="Moorhuhn X in an autumn landscape with a dog at the controls of a machine." width="1280" height="720">
+              <div class="case-copy">
+                <p class="eyebrow">Moorhuhn X</p>
+                <h2 id="case-heading">Taking the hunt to the browser</h2>
+                <p>When I ported Moorhuhn X to WebGL, I reduced the build size so players had less to download before their first hunt.</p>
+                <p>I migrated the rankings from Unity Services to PlayFab and changed the leaderboard to show nearby scores. A player in the middle of the table can see how many points they need to move up one place.</p>
+                <div class="case-foot"><span>WebGL · PlayFab · Build optimization</span><a class="inline" href="https://geekpit.com/games/moorhuhn-x/">View game <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a></div>
+              </div>
+            </template>
+          </li>
+          <li>
+            <a class="project" href="https://geekpit.com/games/moorhuhn-2/" data-article="moorhuhn-2">
+              <div class="frame"><img src="assets/games/moorhuhn-2.jpg" loading="lazy" width="960" height="540" alt=""></div>
+              <div class="project-text">
+                <span class="topic">Performance</span>
+                <h3>Moorhuhn 2</h3>
+                <span class="summary">Hitboxes that follow the animation</span>
+                <svg class="icon forward" aria-hidden="true"><use href="#next"/></svg>
+              </div>
+            </a>
+            <template id="story-moorhuhn-2">
+              <img class="case-art" src="assets/games/moorhuhn-2.jpg" alt="Several birds fly across a wheat field during a timed hunt." width="1280" height="720">
+              <div class="case-copy">
+                <p class="eyebrow">Moorhuhn 2</p>
+                <h2 id="case-heading">Hitboxes that follow the animation</h2>
+                <p>If a bird folds its wings just before a shot, the area that counts as a hit needs to change too. Rebuilding the shape every frame would repeat the same work while the sprite stays still.</p>
+                <p>I updated the polygon collider only when the sprite changed. I also pooled recurring objects so the game could reuse them throughout each hunt.</p>
+                <div class="case-foot"><span>Unity 2D · Polygon colliders · Object pooling</span><a class="inline" href="https://geekpit.com/games/moorhuhn-2/">View game <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a></div>
+              </div>
+            </template>
+          </li>
+          <li>
+            <a class="project" href="https://geekpit.com/games/moorhuhn-remake/" data-article="remake">
+              <div class="frame"><img src="assets/games/remake.jpg" loading="lazy" width="960" height="540" alt=""></div>
+              <div class="project-text">
+                <span class="topic">Input &amp; hardware</span>
+                <h3>Moorhuhn Remake</h3>
+                <span class="summary">Two players, two crosshairs</span>
+                <svg class="icon forward" aria-hidden="true"><use href="#next"/></svg>
+              </div>
+            </a>
+            <template id="story-remake">
+              <img class="case-art" src="assets/games/remake.jpg" alt="Two players aim on a shared Nintendo Switch screen in the Scottish countryside." width="1280" height="720">
+              <div class="case-copy">
+                <p class="eyebrow">Moorhuhn Remake</p>
+                <h2 id="case-heading">Two players, two crosshairs</h2>
+                <p>For a two-player duel on Nintendo Switch, I mapped each Joy-Con to an independent crosshair. Both players can aim and fire at the same time on one screen.</p>
+                <p>On mobile, I integrated the Arkade Blaster controller with Unity. I used Java calls on Android and P/Invoke on iOS to connect the hardware to the game.</p>
+                <div class="case-foot"><span>Joy-Con · Android Java · iOS P/Invoke</span><a class="inline" href="https://geekpit.com/games/moorhuhn-remake/">View game <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a></div>
+              </div>
+            </template>
+          </li>
+          <li>
+            <a class="project" href="https://geekpit.com/games/moorhuhn-winter/" data-article="winter">
+              <div class="frame"><img src="assets/games/winter.jpg" loading="lazy" width="960" height="540" alt=""></div>
+              <div class="project-text">
+                <span class="topic">Localization</span>
+                <h3>Moorhuhn Winter Edition</h3>
+                <span class="summary">Menus in 20 languages</span>
+                <svg class="icon forward" aria-hidden="true"><use href="#next"/></svg>
+              </div>
+            </a>
+            <template id="story-winter">
+              <img class="case-art" src="assets/games/winter.jpg" alt="A winter scene with falling snow, a snowman and a bird wearing a scarf." width="1280" height="720">
+              <div class="case-copy">
+                <p class="eyebrow">Moorhuhn Winter Edition</p>
+                <h2 id="case-heading">Menus in 20 languages</h2>
+                <p>A menu label that fits in one language can overflow the same space in another. Japanese, Korean and Chinese also need characters that the main typeface doesn’t include.</p>
+                <p>I used TextMesh Pro fallback fonts to supply missing characters and dynamic sizing to fit translated text into the menus across 20 languages.</p>
+                <div class="case-foot"><span>TextMesh Pro · Fallback fonts · UI</span><a class="inline" href="https://geekpit.com/games/moorhuhn-winter/">View game <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a></div>
+              </div>
+            </template>
+          </li>
+      </ul>
+    </section>
+    <section class="wrap releases" id="releases" aria-labelledby="release-heading">
+      <p class="eyebrow">Release index</p>
+      <div class="section-top">
+        <h2 id="release-heading">12 Nintendo Switch games</h2>
+        <a class="inline" href="portfolio.pdf" download="Mohamed-Moner-Portfolio.pdf"><svg class="icon" aria-hidden="true"><use href="#down"/></svg> Download PDF</a>
+      </div>
+      <p class="sub">I developed these games with Higgs Games. Eleven Steam listings also credit GeekPit or GeekPit Studio.</p>
+      <ul class="games">
+          <li>
+            <time datetime="2025">2025</time>
+            <span><a class="game" href="https://geekpit.com/games/the-original-moorhuhn-hunt/">The Original Moorhuhn Hunt</a><small>Nintendo leaderboards</small></span>
+            <a class="store" aria-label="The Original Moorhuhn Hunt on Nintendo Switch" title="Nintendo Switch store" href="https://www.nintendo.com/us/store/products/the-original-moorhuhn-hunt-switch/"><svg class="icon console" aria-hidden="true"><use href="#switch"/></svg><svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+          </li>
+          <li>
+            <time datetime="2025">2025</time>
+            <span><a class="game" href="https://geekpit.com/games/moorhuhn-2/">Moorhuhn 2</a><small>Sprite-based hit detection</small></span>
+            <a class="store" aria-label="Moorhuhn 2 on Nintendo Switch" title="Nintendo Switch store" href="https://www.nintendo.com/us/store/products/moorhuhn-2-switch/"><svg class="icon console" aria-hidden="true"><use href="#switch"/></svg><svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+          </li>
+          <li>
+            <time datetime="2025">2025</time>
+            <span><a class="game" href="https://geekpit.com/games/moorhuhn-winter/">Moorhuhn Winter Edition</a><small>Localization in 20 languages</small></span>
+            <a class="store" aria-label="Moorhuhn Winter Edition on Nintendo Switch" title="Nintendo Switch store" href="https://www.nintendo.com/us/store/products/moorhuhn-winter-edition-switch/"><svg class="icon console" aria-hidden="true"><use href="#switch"/></svg><svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+          </li>
+          <li>
+            <time datetime="2024">2024</time>
+            <span><a class="game" href="https://geekpit.com/games/traps-and-treasures-3/">Traps and Treasures 3</a><small>Stage score breakdowns</small></span>
+            <a class="store" aria-label="Traps and Treasures 3 on Nintendo Switch" title="Nintendo Switch store" href="https://www.nintendo.com/us/store/products/moorhuhn-jump-and-run-traps-and-treasures-3-switch/"><svg class="icon console" aria-hidden="true"><use href="#switch"/></svg><svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+          </li>
+          <li>
+            <time datetime="2023">2023</time>
+            <span><a class="game" href="https://geekpit.com/games/moorhuhn-invasion/">Moorhuhn Invasion</a><small>Bonus round scoring</small></span>
+            <a class="store" aria-label="Moorhuhn Invasion on Nintendo Switch" title="Nintendo Switch store" href="https://www.nintendo.com/us/store/products/moorhuhn-invasion-crazy-chicken-invasion-switch/"><svg class="icon console" aria-hidden="true"><use href="#switch"/></svg><svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+          </li>
+          <li>
+            <time datetime="2022">2022</time>
+            <span><a class="game" href="https://geekpit.com/games/moorhuhn-x/">Moorhuhn X</a><small>WebGL port and PlayFab rankings</small></span>
+            <a class="store" aria-label="Moorhuhn X on Nintendo Switch" title="Nintendo Switch store" href="https://www.nintendo.com/us/store/products/moorhuhn-x-crazy-chicken-x-switch/"><svg class="icon console" aria-hidden="true"><use href="#switch"/></svg><svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+          </li>
+          <li>
+            <time datetime="2022">2022</time>
+            <span><a class="game" href="https://geekpit.com/games/moorhuhn-pirates/">Moorhuhn Pirates</a><small>Two modes with separate rankings</small></span>
+            <a class="store" aria-label="Moorhuhn Pirates on Nintendo Switch" title="Nintendo Switch store" href="https://www.nintendo.com/en-ca/store/products/moorhuhn-pirates-crazy-chicken-pirates-switch/"><svg class="icon console" aria-hidden="true"><use href="#switch"/></svg><svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+          </li>
+          <li>
+            <time datetime="2022">2022</time>
+            <span><a class="game" href="https://geekpit.com/games/traps-and-treasures-2/">Traps and Treasures 2</a><small>Per-stage online rankings</small></span>
+            <a class="store" aria-label="Traps and Treasures 2 on Nintendo Switch" title="Nintendo Switch store" href="https://www.nintendo.com/us/store/products/moorhuhn-jump-and-run-traps-and-treasures-2-switch/"><svg class="icon console" aria-hidden="true"><use href="#switch"/></svg><svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+          </li>
+          <li>
+            <time datetime="2021">2021</time>
+            <span><a class="game" href="https://geekpit.com/games/moorhuhn-kart-2/">Moorhuhn Kart 2</a><small>Local and online multiplayer</small></span>
+            <a class="store" aria-label="Moorhuhn Kart 2 on Nintendo Switch" title="Nintendo Switch store" href="https://www.nintendo.com/us/store/products/moorhuhn-kart-2-switch/"><svg class="icon console" aria-hidden="true"><use href="#switch"/></svg><svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+          </li>
+          <li>
+            <time datetime="2021">2021</time>
+            <span><a class="game" href="https://geekpit.com/games/traps-and-treasures/">Traps and Treasures</a><small>Jumping, swinging and combat</small></span>
+            <a class="store" aria-label="Traps and Treasures on Nintendo Switch" title="Nintendo Switch store" href="https://www.nintendo.com/us/store/products/moorhuhn-jump-and-run-traps-and-treasures-switch/"><svg class="icon console" aria-hidden="true"><use href="#switch"/></svg><svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+          </li>
+          <li>
+            <time datetime="2018">2018</time>
+            <span><a class="game" href="https://geekpit.com/games/moorhuhn-wanted/">Moorhuhn Wanted</a><small>Touch and motion controls</small></span>
+            <a class="store" aria-label="Moorhuhn Wanted on Nintendo Switch" title="Nintendo Switch store" href="https://www.nintendo.com/us/store/products/moorhuhn-wanted-switch/"><svg class="icon console" aria-hidden="true"><use href="#switch"/></svg><svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+          </li>
+          <li>
+            <time datetime="2018">2018</time>
+            <span><a class="game" href="https://geekpit.com/games/moorhuhn-remake/">Moorhuhn Remake</a><small>Independent Joy-Con aiming</small></span>
+            <a class="store" aria-label="Moorhuhn Remake on Nintendo Switch" title="Nintendo Switch store" href="https://www.nintendo.com/us/store/products/moorhuhn-remake-switch/"><svg class="icon console" aria-hidden="true"><use href="#switch"/></svg><svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+          </li>
+      </ul>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="wrap">
+      <div class="contact">
+        <div><h2>Get in touch</h2><a class="email" href="mailto:contact@geekpit.com">contact@geekpit.com <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a></div>
+        <div class="contacts">
+          <a href="https://www.linkedin.com/in/mohamed-moner-42a5bb11b/"><svg class="icon" aria-hidden="true"><use href="#li"/></svg> LinkedIn</a>
+          <a href="https://github.com/medo5426"><svg class="icon" aria-hidden="true"><use href="#gh"/></svg> GitHub</a>
+          <a href="https://geekpit.com/">GeekPit Studio <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+        </div>
+      </div>
+      <div class="credits">
+        <span>Mohamed Moner <span class="place"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg> Cairo, Egypt</span></span>
+        <small>Game artwork and footage belong to their respective rights holders.</small>
+        <a href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="#next"/></svg></a>
+      </div>
+    </div>
+  </footer>
+  <dialog id="case" aria-labelledby="case-heading">
+    <form method="dialog"><button class="circle close" aria-label="Close project" autofocus><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></form>
+    <article></article>
+  </dialog>
+  <dialog id="reel" aria-labelledby="reel-heading">
+    <div class="reel-top">
+      <h2 id="reel-heading">GeekPit Studio <span>Game reel</span></h2>
+      <form method="dialog"><button class="circle" aria-label="Close video" autofocus><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></form>
+    </div>
+    <video controls playsinline preload="none" aria-label="32-second gameplay reel" data-src="assets/reel.mp4">
+      <track kind="captions" src="assets/reel.vtt" srclang="en" label="English">
+    </video>
+    <p class="fallback">If the video won’t play, <a href="assets/reel.mp4" download>download the MP4</a>.</p>
+  </dialog>
 </body>
 </html>
